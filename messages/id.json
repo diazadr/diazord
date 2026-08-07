@@ -1,0 +1,437 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "experience": "Pengalaman",
+    "education": "Pendidikan",
+    "organizational": "Organisasi",
+    "skills": "Keahlian",
+    "certification": "Sertifikasi",
+    "projects": "Proyek",
+    "socialMedia": "Sosial Media",
+    "contact": "Kontak"
+  },
+  "hero": {
+    "greeting": "Greetings, I'm",
+    "name": "Diaz Adriansyah",
+    "subtitle": "Mahasiswa Teknik Otomasi",
+    "description": "Mahasiswa Teknik Otomasi Manufaktur dan Mekatronika di Politeknik Manufaktur Bandung, berfokus pada Teknologi Rekayasa Informatika Industri. Saya membangun solusi digital yang menjembatani sistem industri dan perangkat lunak modern.",
+    "cta": "Unduh CV",
+    "roles": [
+      "Industrial Internet of Things (IIoT)",
+      "Smart Manufacturing Solutions",
+      "Web & Mobile Automation",
+      "Cyber-Physical Systems"
+    ]
+  },
+  "about": {
+    "title": "Ringkasan",
+    "subtitle": "Ringkasan Profesional",
+    "bio1": "Mahasiswa Teknologi Rekayasa Informatika Industri di Politeknik Manufaktur Bandung (IPK 3.50/4.00) dengan pengalaman langsung dalam pemantauan peralatan industri, sistem pemeliharaan, dan integrasi Industri 4.0.",
+    "bio2": "Memiliki kemampuan yang terbukti dalam membangun sistem pelacakan OEE dan downtime secara real-time, serta mengembangkan platform MES dan ERP untuk lingkungan manufaktur. Mahir dalam mendokumentasikan temuan teknis, mengelola proyek lintas fungsi, dan memberikan solusi peningkatan berkelanjutan (continuous improvement) dalam pengaturan produksi aktif.",
+    "education": "Pendidikan",
+    "university": "Politeknik Manufaktur Bandung",
+    "department": "Jurusan Teknik Otomasi Manufaktur dan Mekatronika",
+    "program": "Teknologi Rekayasa Informatika Industri",
+    "cvUrl": "#",
+    "downloadCv": "Unduh CV",
+    "educationLabel": "Pendidikan",
+    "statsProjects": "Proyek",
+    "statsTech": "Teknologi",
+    "statsCategories": "Kategori Keahlian"
+  },
+  "education": {
+    "title": "Pendidikan",
+    "subtitle": "Latar belakang akademis saya",
+    "description": "Riwayat pendidikan formal dan latar belakang akademik saya.",
+    "details": {
+      "back": "Kembali",
+      "notFound": "Pendidikan tidak ditemukan.",
+      "academicOverview": "01. Ringkasan Akademik",
+      "keyAchievements": "02. Pencapaian Utama",
+      "additionalNotes": "03. Catatan Tambahan",
+      "relevantCoursework": "Mata Kuliah Relevan",
+      "currentGpa": "IPK Saat Ini",
+      "labels": {
+        "degree": "Gelar",
+        "institution": "Institusi",
+        "location": "Lokasi",
+        "period": "Periode",
+        "gpa": "IPK"
+      }
+    },
+    "items": [
+      {
+        "university": "Politeknik Manufaktur Bandung",
+        "department": "Jurusan Teknik Otomasi Manufaktur dan Mekatronika",
+        "program": "D4 Teknologi Rekayasa Informatika Industri",
+        "period": "2023 — Sekarang",
+        "location": "Bandung, Indonesia",
+        "description": "IPK: 3.50 / 4.00",
+        "image": "/images/polman.png"
+      },
+      {
+        "university": "SMK Negeri 2 Bandung",
+        "department": "Rekayasa Perangkat Lunak",
+        "program": "",
+        "period": "2020 — 2023",
+        "location": "Bandung, Indonesia",
+        "description": "",
+        "image": "/images/smkn2.webp"
+      }
+    ]
+  },
+  "experience": {
+    "title": "Pengalaman",
+    "subtitle": "Perjalanan profesional saya",
+    "description": "Rekam jejak pengalaman kerja dan proyek profesional saya.",
+    "details": {
+      "back": "Kembali",
+      "overview": "Ringkasan",
+      "responsibilities": "Tanggung Jawab Utama & Pencapaian",
+      "technologies": "Teknologi & Keahlian",
+      "wantToKnowMore": "Ingin tahu lebih lanjut?",
+      "checkProjects": "Lihat proyek saya untuk melihat bagaimana saya menerapkan keahlian ini di dunia nyata.",
+      "viewProjects": "LIHAT PROYEK",
+      "notFound": "Pengalaman tidak ditemukan."
+    },
+    "items": [
+      {
+        "role": "TLM Intern",
+        "company": "SLB",
+        "period": "Juni 2026 — Sekarang",
+        "location": "Jakarta, Indonesia",
+        "description": "Mendukung layanan ladang minyak dan sistem data industri melalui solusi teknologi canggih dan manajemen log yang efisien.",
+        "points": [
+          "Mengembangkan solusi logging otomatis yang mengurangi waktu entri data manual sebesar 30%.",
+          "Berkolaborasi dengan tim lintas fungsi untuk mengintegrasikan perangkat IoT baru ke dalam kerangka logging warisan.",
+          "Mempertahankan uptime sebesar 99.9% untuk dasbor pemantauan data penting."
+        ],
+        "tags": [
+          "IoT",
+          "Data Management",
+          "Automation",
+          "Python",
+          "React"
+        ],
+        "image": "/images/slb.webp"
+      },
+      {
+        "role": "Project Manager, Fullstack Developer & IIoT Engineer",
+        "company": "Intern Polman Kampus 2 Majalengka",
+        "period": "Feb 2026 — Mei 2026",
+        "points": [
+          "MANGO (Manufacturing Advisor & Go Up Together): Memimpin pengembangan platform kolaborasi skala besar, membangun fitur seperti Reservasi Mesin, MES, dan ERP.",
+          "Mengintegrasikan ERP dengan sistem Edge Manufacturing menggunakan Laravel, Next.js, dan PostgreSQL.",
+          "Edge Manufacturing System: Membangun solusi Industri 4.0 yang terintegrasi dengan MANGO untuk pelacakan OEE dan downtime.",
+          "Membangun solusi Edge Computing menggunakan Golang, InfluxDB, MQTT, dan Grafana untuk monitoring mesin real-time.",
+          "Polman 375 Continues Improvement: Membangun sistem perbaikan dan pemantauan lingkungan kerja kampus menggunakan Laravel Livewire dan PostgreSQL."
+        ],
+        "image": "/images/polman.png"
+      },
+      {
+        "role": "Freelance Backend Engineer",
+        "company": "UPT Puskesmas Garuda (Sistem Kontrol Dokumen)",
+        "period": "Jan 2025 — Feb 2025",
+        "points": [
+          "Mengimplementasikan Role-Based Access Control (RBAC) menggunakan Laravel untuk alur kerja manajemen dokumen.",
+          "Mengintegrasikan backend dengan database MySQL untuk penyimpanan dan pengambilan dokumen yang terstruktur."
+        ],
+        "image": "/images/upt.webp"
+      },
+      {
+        "role": "Mobile IoT Developer",
+        "company": "PT Langgeng Sejahtera Kreasi Komputasi (PPTIK-ITB) Intern",
+        "period": "Jan 2022 — Jun 2022",
+        "points": [
+          "IWK Smartcard Saga: Membangun aplikasi absensi seluler berbasis Flutter yang terintegrasi dengan pembaca kartu RFID.",
+          "Mengotomatiskan identifikasi karyawan dan pencatatan kehadiran real-time melalui pemindaian digital.",
+          "IWK Center of Gravity: Mengembangkan aplikasi seluler Flutter yang terhubung ke perangkat penimbangan digital, mencatat data pengukuran secara real-time."
+        ],
+        "image": "/images/lskk.webp"
+      }
+    ]
+  },
+  "organizational": {
+    "title": "Pengalaman Organisasi",
+    "subtitle": "Komunitas & Kepemimpinan",
+    "description": "Keterlibatan saya dalam berbagai komunitas, kepemimpinan, dan kegiatan organisasi.",
+    "items": [
+      {
+        "role": "Staf Divisi Website",
+        "company": "Himpunan Mahasiswa Mekatronika Otomasi (HIMAMO)",
+        "period": "Agt 2023 — Jan 2026",
+        "description": "Organisasi kemahasiswaan tingkat jurusan yang mewadahi aspirasi, kreativitas, dan pengembangan keilmuan mahasiswa di bidang mekatronika, robotika, dan otomasi industri melalui berbagai proyek kolaboratif dan inovatif.",
+        "points": [
+          "Memimpin tim pengembang web untuk membangun dan memelihara situs web resmi organisasi menggunakan Laravel 11.",
+          "Membimbing dan memantau staf junior dalam pengembangan perangkat lunak web dan dasar-dasar rekayasa perangkat lunak."
+        ],
+        "values": [
+          {
+            "icon": "bolt",
+            "title": "Inovasi",
+            "description": "Terus mendorong batasan teknologi melalui solusi kreatif."
+          },
+          {
+            "icon": "users",
+            "title": "Kolaborasi",
+            "description": "Bekerja sama untuk mencapai hasil yang lebih baik dan berkelanjutan."
+          },
+          {
+            "icon": "target",
+            "title": "Integritas",
+            "description": "Menjunjung tinggi kejujuran, transparansi, dan prinsip etika yang kuat dalam setiap tindakan."
+          },
+          {
+            "icon": "star",
+            "title": "Keunggulan",
+            "description": "Berusaha mencapai kualitas tertinggi dan peningkatan berkelanjutan dalam segala upaya."
+          }
+        ],
+        "image": "/images/himamo.webp"
+      },
+      {
+        "role": "Mentor & Instruktur Divisi IoT",
+        "company": "Unit Kegiatan Mahasiswa Amateur Telecommunication Information Technology (ATI)",
+        "period": "Agt 2023 — Sekarang",
+        "description": "Unit kegiatan mahasiswa yang berfokus pada riset, pengembangan, dan penerapan teknologi telekomunikasi, informasi, dan Internet of Things (IoT) dengan pendekatan praktis.",
+        "points": [
+          "Merancang dan menyampaikan kurikulum IoT yang mencakup protokol standar industri termasuk MQTT untuk anggota mahasiswa.",
+          "Membimbing proyek langsung yang menjembatani konsep teoretis IoT dengan implementasi praktis."
+        ],
+        "image": "/images/ati.webp"
+      },
+      {
+        "role": "Anggota",
+        "company": "ITERATI - The Institute of Engineering Technician and Technologist Indonesia",
+        "period": "Sekarang",
+        "description": "Institusi profesional nasional yang mewadahi para teknisi dan teknolog rekayasa di Indonesia untuk pengembangan kompetensi dan jaringan profesional berkelanjutan.",
+        "points": [
+          "Anggota aktif institusi profesional untuk teknisi dan teknolog rekayasa di Indonesia.",
+          "Berpartisipasi dalam pengembangan profesional dan jaringan dalam komunitas rekayasa nasional."
+        ],
+        "image": "/images/iterati.webp"
+      }
+    ],
+    "details": {
+      "mission": "Misi kami",
+      "vision": "Visi kami",
+      "goal": "Tujuan kami",
+      "history": "Sejarah",
+      "yearsOfInnovation": "{count} tahun inovasi dan pertumbuhan",
+      "since": "Sejak",
+      "learnMore": "Pelajari Lebih Lanjut",
+      "keyResponsibilities": "Tanggung Jawab Utama",
+      "coreValues": "Nilai inti yang mendasari semua yang kami lakukan",
+      "notFound": "Organisasi tidak ditemukan."
+    }
+  },
+  "skills": {
+    "title": "Keahlian & Teknologi",
+    "subtitle": "Alat yang saya gunakan",
+    "description": "Berikut adalah daftar berbagai alat, bahasa pemrograman, dan teknologi yang pernah saya gunakan dalam perjalanan saya mengembangkan berbagai macam solusi perangkat lunak maupun sistem otomasi industri.",
+    "website": {
+      "title": "Pengembangan Web",
+      "description": "Membangun aplikasi web yang responsif, berkinerja tinggi, dan kuat menggunakan teknologi full-stack modern."
+    },
+    "iiot": {
+      "title": "Industrial Internet of Things",
+      "description": "Menghubungkan perangkat keras industri, akuisisi data real-time, dan membangun sistem monitoring untuk Industri 4.0."
+    },
+    "mobile": {
+      "title": "Pengembangan Mobile",
+      "description": "Membuat aplikasi mobile lintas platform untuk pengalaman pengguna yang mulus di iOS dan Android."
+    },
+    "database": {
+      "title": "Database",
+      "description": "Merancang solusi penyimpanan data yang efisien menggunakan SQL dan NoSQL untuk aplikasi berkinerja tinggi."
+    },
+    "infrastructure": {
+      "title": "Infrastruktur",
+      "description": "Mendeploy, mengelola, dan menskalakan aplikasi menggunakan containerization dan praktik DevOps modern."
+    },
+    "design": {
+      "title": "Desain",
+      "description": "Membuat prototipe dan merancang antarmuka pengguna yang intuitif dengan fokus pada pengalaman pengguna."
+    },
+    "engineering_design": {
+      "title": "Desain Teknik",
+      "description": "Membuat gambar teknik dan model 2D serta 3D yang presisi untuk aplikasi industri."
+    },
+    "labels": {
+      "skills": "Keahlian",
+      "languages": "Bahasa",
+      "tools": "Alat"
+    },
+    "groups": {
+      "software": "Software Development",
+      "iiot": "Otomasi Industri"
+    }
+  },
+  "projects": {
+    "title": "Proyek",
+    "subtitle": "Beberapa karya terbaru saya",
+    "description": "Portofolio proyek-proyek terbaru yang telah saya kerjakan.",
+    "viewProject": "Lihat Proyek",
+    "viewCode": "Kode Sumber",
+    "items": [
+      {
+        "title": "Sistem Pemanen Air Hujan Pintar",
+        "description": "Pemantauan suhu, kelembaban, dan tingkat air secara real-time dengan kontrol pompa pintar otomatis. Dashboard web untuk kontrol manual dan visualisasi data.",
+        "tech": [
+          "ESP8266",
+          "Shiftr.io",
+          "Laravel",
+          "Tailwind CSS"
+        ]
+      },
+      {
+        "title": "Sistem Pakar – Diagnosis Kesalahan Motor AC",
+        "description": "Sistem pakar berbasis aturan untuk mendiagnosis kesalahan pada motor AC tiga fase yang digunakan di lingkungan industri. Diagnosis interaktif berbasis gejala.",
+        "tech": [
+          "FastAPI",
+          "Next.js",
+          "Docker"
+        ]
+      },
+      {
+        "title": "QC Tools – Perangkat Statistik",
+        "description": "Toolkit QC berbasis React untuk analisis statistik. Termasuk Checksheet, Pareto, dan Histogram berdasarkan Metode Statistik untuk Peningkatan Kualitas.",
+        "tech": [
+          "React.js",
+          "Tailwind CSS",
+          "JavaScript"
+        ]
+      },
+      {
+        "title": "Kontroler Robot Sepak Bola WiFi",
+        "description": "Aplikasi mobile untuk mengendalikan mobil robot sepak bola via WiFi menggunakan konektivitas ESP8266 dan perintah pengenalan suara.",
+        "tech": [
+          "MIT App Inventor",
+          "ESP8266",
+          "Speech Recognizer"
+        ]
+      }
+    ],
+    "details": {
+      "featuredRepo": "Repositori Pilihan",
+      "loadingRepo": "Memuat detail repositori..."
+    }
+  },
+  "contact": {
+    "title": "Hubungi Saya",
+    "subtitle": "Mari bekerja sama",
+    "description": "Jika ada pertanyaan atau kesempatan kerja sama, silakan hubungi saya melalui form di bawah ini.",
+    "info": "Jangan ragu untuk menghubungi saya untuk kolaborasi, pertanyaan proyek, atau sekadar obrolan tentang teknologi dan otomasi.",
+    "nameLabel": "Nama Anda",
+    "emailLabel": "Alamat Email",
+    "messageLabel": "Pesan",
+    "messagePlaceholder": "Ceritakan tentang proyek atau ide Anda...",
+    "send": "Kirim Pesan",
+    "sending": "Mengirim...",
+    "success": "Pesan berhasil dikirim! Saya akan segera menghubungi Anda.",
+    "location": "Bandung, Indonesia",
+    "availability": "Tersedia untuk proyek freelance"
+  },
+  "socialMedia": {
+    "title": "Media Sosial",
+    "subtitle": "Terhubung dengan saya",
+    "description": "Temukan dan terhubung dengan saya melalui berbagai platform media sosial.",
+    "youtube": "Kanal YouTube",
+    "instagram": "Instagram",
+    "linkedin": "LinkedIn",
+    "followInstagram": "Ikuti di Instagram",
+    "connectLinkedin": "Terhubung di LinkedIn",
+    "googleSites": "Google Sites",
+    "openGoogleSites": "Buka di Tab Baru",
+    "github": "Profil GitHub",
+    "viewGithub": "Buka di GitHub",
+    "githubRepo": "Repositori Pilihan",
+    "googleSitesFallback": "Untuk alasan keamanan, Google Sites tidak dapat ditampilkan secara langsung di sini."
+  },
+  "certification": {
+    "title": "Sertifikasi & Penghargaan",
+    "subtitle": "Pencapaian & Pengakuan",
+    "description": "Daftar sertifikasi profesional dan penghargaan yang pernah saya raih.",
+    "certBtn": "Sertifikasi",
+    "apprBtn": "Penghargaan",
+    "certifications": [
+      {
+        "title": "Sertifikasi Pengembang Web",
+        "issuer": "BNSP",
+        "date": "2024",
+        "description": "Sertifikasi nasional untuk kompetensi pengembangan web yang dikeluarkan oleh Badan Nasional Sertifikasi Profesi Indonesia.",
+        "image": "/images/cert-placeholder.jpg"
+      },
+      {
+        "title": "Administrator Jaringan Junior",
+        "issuer": "BNSP",
+        "date": "2024",
+        "description": "Sertifikasi nasional untuk kompetensi administrasi jaringan junior meliputi konfigurasi jaringan, troubleshooting, dan keamanan.",
+        "image": "/images/cert-placeholder.jpg"
+      },
+      {
+        "title": "Dasar Pengembangan IoT",
+        "issuer": "Dicoding Indonesia",
+        "date": "2023",
+        "description": "Sertifikasi dalam pengembangan Internet of Things meliputi integrasi sensor, protokol komunikasi, dan konektivitas cloud.",
+        "image": "/images/dicoding.webp"
+      },
+      {
+        "title": "Pemrograman Python",
+        "issuer": "Dicoding Indonesia",
+        "date": "2023",
+        "description": "Sertifikasi dalam dasar-dasar pemrograman Python termasuk struktur data, algoritma, dan pengembangan aplikasi.",
+        "image": "/images/dicoding.webp"
+      },
+      {
+        "title": "Dasar Cloud Computing",
+        "issuer": "Dicoding Indonesia",
+        "date": "2023",
+        "description": "Sertifikasi dasar yang mencakup arsitektur cloud, model deployment, dan penyedia layanan cloud.",
+        "image": "/images/dicoding.webp"
+      }
+    ],
+    "appreciations": [
+      {
+        "title": "Penghargaan Inovasi Terbaik",
+        "from": "Polman Bandung",
+        "date": "2024",
+        "description": "Diberikan atas inovasi luar biasa dalam proyek tugas akhir tentang sistem monitoring Industrial IoT.",
+        "image": "/images/polman.png"
+      },
+      {
+        "title": "Juara 1 - Kompetisi Pengembangan Web",
+        "from": "TechFest 2024",
+        "date": "2024",
+        "description": "Meraih juara pertama dalam kompetisi pengembangan web nasional untuk membangun dashboard industri real-time.",
+        "image": "/images/cert-placeholder.jpg"
+      },
+      {
+        "title": "Pencapaian Daftar Dekan",
+        "from": "Polman Bandung",
+        "date": "2023",
+        "description": "Diakui atas kinerja akademik luar biasa dengan IPK di atas 3.5 selama beberapa semester berturut-turut.",
+        "image": "/images/polman.png"
+      },
+      {
+        "title": "Presenter Terbaik - Seminar IoT",
+        "from": "IEEE Student Branch",
+        "date": "2023",
+        "description": "Mendapat penghargaan presenter terbaik di seminar IoT IEEE Student Branch untuk presentasi riset smart manufacturing.",
+        "image": "/images/cert-placeholder.jpg"
+      },
+      {
+        "title": "Kontributor Utama - Open Source",
+        "from": "Komunitas GitHub",
+        "date": "2023",
+        "description": "Diakui sebagai kontributor open-source utama karena aktif memelihara dan berkontribusi pada proyek komunitas.",
+        "image": "/images/cert-placeholder.jpg"
+      }
+    ]
+  },
+  "footer": {
+    "rights": "Hak cipta dilindungi.",
+    "tagline": "Dibangun dengan passion & presisi"
+  }
+}

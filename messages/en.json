@@ -1,0 +1,437 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "education": "Education",
+    "organizational": "Organizational",
+    "skills": "Skills",
+    "certification": "Certification",
+    "projects": "Projects",
+    "socialMedia": "Social",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Greetings, I'm",
+    "name": "Diaz Adriansyah",
+    "subtitle": "Automation Engineering Student",
+    "description": "Manufacturing Automation and Mechatronics Engineering student at Politeknik Manufaktur Bandung, focusing on Industrial Informatics Engineering Technology. I build digital solutions bridging industrial systems and modern software.",
+    "cta": "Download CV",
+    "roles": [
+      "Industrial Internet of Things (IIoT)",
+      "Smart Manufacturing Solutions",
+      "Web & Mobile Automation",
+      "Cyber-Physical Systems"
+    ]
+  },
+  "about": {
+    "title": "Summary",
+    "subtitle": "Professional Overview",
+    "bio1": "Industrial Informatics Engineering student at Politeknik Manufaktur Bandung (GPA 3.50/4.00) with hands-on experience in industrial equipment monitoring, maintenance systems, and Industry 4.0 integration.",
+    "bio2": "Proven ability to build real-time OEE and downtime tracking systems, and develop MES and ERP platforms for manufacturing environments. Adept at documenting technical findings, managing cross-functional projects, and delivering continuous improvement solutions in active production settings.",
+    "education": "Education",
+    "university": "Politeknik Manufaktur Bandung",
+    "department": "Dept. of Automation Engineering & Mechatronics",
+    "program": "Industrial Informatics Engineering Technology",
+    "cvUrl": "#",
+    "downloadCv": "Download CV",
+    "educationLabel": "Education",
+    "statsProjects": "Projects",
+    "statsTech": "Technologies",
+    "statsCategories": "Skill Categories"
+  },
+  "education": {
+    "title": "Education",
+    "subtitle": "My academic background",
+    "description": "My formal education history and academic background.",
+    "details": {
+      "back": "Back",
+      "notFound": "Education not found.",
+      "academicOverview": "01. Academic Overview",
+      "keyAchievements": "02. Key Achievements",
+      "additionalNotes": "03. Additional Notes",
+      "relevantCoursework": "Relevant Coursework",
+      "currentGpa": "Current GPA",
+      "labels": {
+        "degree": "Degree",
+        "institution": "Institution",
+        "location": "Location",
+        "period": "Period",
+        "gpa": "GPA"
+      }
+    },
+    "items": [
+      {
+        "university": "Politeknik Manufaktur Bandung",
+        "department": "Dept. of Automation Engineering & Mechatronics",
+        "program": "D4 Industrial Informatics Engineering Technology",
+        "period": "2023 — Present",
+        "location": "Bandung, Indonesia",
+        "description": "GPA: 3.50 / 4.00",
+        "image": "/images/polman.png"
+      },
+      {
+        "university": "SMK Negeri 2 Bandung",
+        "department": "Software Engineering",
+        "program": "",
+        "period": "2020 — 2023",
+        "location": "Bandung, Indonesia",
+        "description": "",
+        "image": "/images/smkn2.webp"
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "My professional journey",
+    "description": "A track record of my professional work experience and projects.",
+    "details": {
+      "back": "Back",
+      "overview": "Overview",
+      "responsibilities": "Key Responsibilities & Achievements",
+      "technologies": "Technologies & Skills",
+      "wantToKnowMore": "Want to know more?",
+      "checkProjects": "Check out my projects to see how I applied these skills in real-world scenarios.",
+      "viewProjects": "VIEW PROJECTS",
+      "notFound": "Experience not found."
+    },
+    "items": [
+      {
+        "role": "TLM Intern",
+        "company": "SLB",
+        "period": "June 2026 — Present",
+        "location": "Jakarta, Indonesia",
+        "description": "Supporting oilfield services and industrial data systems through advanced technology solutions and efficient log management.",
+        "points": [
+          "Developed automated logging solutions that reduced manual data entry time by 30%.",
+          "Collaborated with cross-functional teams to integrate new IoT devices into the legacy logging framework.",
+          "Maintained uptime of 99.9% for critical data monitoring dashboards."
+        ],
+        "tags": [
+          "IoT",
+          "Data Management",
+          "Automation",
+          "Python",
+          "React"
+        ],
+        "image": "/images/slb.webp"
+      },
+      {
+        "role": "Project Manager, Fullstack Developer & IIoT Engineer",
+        "company": "Polman Majalengka Campus 2 Intern",
+        "period": "Feb 2026 — May 2026",
+        "points": [
+          "MANGO (Manufacturing Advisor & Go Up Together): Led development of a large-scale collaboration platform, building features like Machine Reservation, MES, and ERP.",
+          "Integrated ERP with Edge Manufacturing System using Laravel, Next.js, and PostgreSQL.",
+          "Edge Manufacturing System: Built an Industry 4.0 solution integrated with MANGO for OEE and downtime tracking.",
+          "Built Edge Computing solutions using Golang, InfluxDB, MQTT, and Grafana for real-time machine monitoring.",
+          "Polman 375 Continues Improvement: Built a campus-wide workplace improvement and monitoring system using Laravel Livewire and PostgreSQL."
+        ],
+        "image": "/images/polman.png"
+      },
+      {
+        "role": "Freelance Backend Engineer",
+        "company": "UPT Puskesmas Garuda (Document Control System)",
+        "period": "Jan 2025 — Feb 2025",
+        "points": [
+          "Implemented Role-Based Access Control (RBAC) using Laravel for document management workflows.",
+          "Integrated backend with MySQL database for structured document storage and retrieval."
+        ],
+        "image": "/images/upt.webp"
+      },
+      {
+        "role": "Mobile IoT Developer",
+        "company": "PT Langgeng Sejahtera Kreasi Komputasi (PPTIK-ITB) Intern",
+        "period": "Jan 2022 — Jun 2022",
+        "points": [
+          "IWK Smartcard Saga: Built a Flutter-based mobile attendance app integrated with RFID card readers.",
+          "Enabled automated employee identification and real-time attendance logging through digital scanning.",
+          "IWK Center of Gravity: Developed a Flutter mobile app connected to a digital weighing device, recording measurement data in real time."
+        ],
+        "image": "/images/lskk.webp"
+      }
+    ]
+  },
+  "organizational": {
+    "title": "Organizational Experience",
+    "subtitle": "Communities & Leadership",
+    "description": "My involvement in various communities, leadership roles, and organizational activities.",
+    "items": [
+      {
+        "role": "Website Division Staff",
+        "company": "Himpunan Mahasiswa Mekatronika Otomasi (HIMAMO)",
+        "period": "Aug 2023 — Jan 2026",
+        "description": "A department-level student organization that accommodates the aspirations, creativity, and scientific development of students in the fields of mechatronics, robotics, and industrial automation through various collaborative and innovative projects.",
+        "points": [
+          "Led a team of web developers to build and maintain the organization's official website using Laravel 11.",
+          "Mentored and monitored junior staff in web software development and software engineering fundamentals."
+        ],
+        "values": [
+          {
+            "icon": "bolt",
+            "title": "Innovation",
+            "description": "Continuously pushing the boundaries of technology through creative solutions."
+          },
+          {
+            "icon": "users",
+            "title": "Collaboration",
+            "description": "Working together to achieve better and sustainable results."
+          },
+          {
+            "icon": "target",
+            "title": "Integrity",
+            "description": "Maintaining honesty, transparency, and strong ethical principles in every action."
+          },
+          {
+            "icon": "star",
+            "title": "Excellence",
+            "description": "Striving for the highest quality and continuous improvement in all endeavors."
+          }
+        ],
+        "image": "/images/himamo.webp"
+      },
+      {
+        "role": "IoT Division Mentor & Instructor",
+        "company": "Amateur Telecommunication Information Technology (ATI) Student Activity Unit",
+        "period": "Aug 2023 — Present",
+        "description": "A student activity unit focusing on research, development, and application of telecommunication, information, and Internet of Things (IoT) technologies with a practical approach.",
+        "points": [
+          "Designed and delivered IoT curriculum covering industry-standard protocols including MQTT for student members.",
+          "Guided hands-on projects bridging theoretical IoT concepts with practical implementation."
+        ],
+        "image": "/images/ati.webp"
+      },
+      {
+        "role": "Member",
+        "company": "ITERATI - The Institute of Engineering Technician and Technologist Indonesia",
+        "period": "Present",
+        "description": "A national professional institution that accommodates engineering technicians and technologists in Indonesia for continuous professional network and competency development.",
+        "points": [
+          "Active member of the professional institute for engineering technicians and technologists in Indonesia.",
+          "Participated in professional development and networking within the national engineering community."
+        ],
+        "image": "/images/iterati.webp"
+      }
+    ],
+    "details": {
+      "mission": "Our mission",
+      "vision": "Our vision",
+      "goal": "Our goal",
+      "history": "History",
+      "yearsOfInnovation": "{count} years of innovation and growth",
+      "since": "Since",
+      "learnMore": "Learn More",
+      "keyResponsibilities": "Key Responsibilities",
+      "coreValues": "The core value that derives from everything we do",
+      "notFound": "Organization not found."
+    }
+  },
+  "skills": {
+    "title": "Skills & Technologies",
+    "subtitle": "Tools I work with",
+    "description": "Here is an overview of the various tools, programming languages, and technologies I have utilized in my journey developing software solutions and industrial automation systems.",
+    "website": {
+      "title": "Web Development",
+      "description": "Building responsive, performant, and robust web applications using modern full-stack technologies."
+    },
+    "iiot": {
+      "title": "Industrial Internet of Things",
+      "description": "Connecting industrial hardware, acquiring real-time data, and building monitoring systems for Industry 4.0."
+    },
+    "mobile": {
+      "title": "Mobile Development",
+      "description": "Creating cross-platform mobile applications for seamless user experiences on iOS and Android."
+    },
+    "database": {
+      "title": "Database",
+      "description": "Architecting efficient data storage solutions using SQL and NoSQL for high-performance applications."
+    },
+    "infrastructure": {
+      "title": "Infrastructure",
+      "description": "Deploying, scaling, and managing applications using containerization and modern DevOps practices."
+    },
+    "design": {
+      "title": "Design",
+      "description": "Prototyping and designing intuitive user interfaces with a focus on user experience."
+    },
+    "engineering_design": {
+      "title": "Engineering Design",
+      "description": "Creating precise 2D and 3D technical drawings and models for industrial applications."
+    },
+    "labels": {
+      "skills": "Skills",
+      "languages": "Languages",
+      "tools": "Tools"
+    },
+    "groups": {
+      "software": "Software Development",
+      "iiot": "Industrial Automation"
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Some of my recent work",
+    "description": "A portfolio of the latest projects I have worked on.",
+    "viewProject": "View Project",
+    "viewCode": "Source Code",
+    "items": [
+      {
+        "title": "Smart Rainwater Harvesting System",
+        "description": "Real-time monitoring of temperature, humidity, and water level with automated smart pump control. Web dashboard for manual control and data visualization.",
+        "tech": [
+          "ESP8266",
+          "Shiftr.io",
+          "Laravel",
+          "Tailwind CSS"
+        ]
+      },
+      {
+        "title": "Expert System – AC Motor Fault Diagnosis",
+        "description": "Rule-based expert system for diagnosing faults in three-phase AC motors used in industrial environments. Interactive symptom-based diagnosis.",
+        "tech": [
+          "FastAPI",
+          "Next.js",
+          "Docker"
+        ]
+      },
+      {
+        "title": "QC Tools – Statistical Toolkit",
+        "description": "React-based QC toolkit for statistical analysis. Includes Checksheet, Pareto, and Histogram based on Statistical Methods for Quality Improvement.",
+        "tech": [
+          "React.js",
+          "Tailwind CSS",
+          "JavaScript"
+        ]
+      },
+      {
+        "title": "WiFi Robot Soccer Controller",
+        "description": "Mobile application for controlling a soccer robot car via WiFi using ESP8266 connectivity and voice recognition commands.",
+        "tech": [
+          "MIT App Inventor",
+          "ESP8266",
+          "Speech Recognizer"
+        ]
+      }
+    ],
+    "details": {
+      "featuredRepo": "Featured Repository",
+      "loadingRepo": "Loading repository details..."
+    }
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's work together",
+    "description": "If you have any questions or collaboration opportunities, please reach out using the form below.",
+    "info": "Feel free to reach out for collaborations, project inquiries, or just a friendly chat about technology and automation.",
+    "nameLabel": "Your Name",
+    "emailLabel": "Email Address",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Tell me about your project or idea...",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent successfully! I'll get back to you soon.",
+    "location": "Bandung, Indonesia",
+    "availability": "Available for freelance projects"
+  },
+  "socialMedia": {
+    "title": "Social Media",
+    "subtitle": "Connect with me online",
+    "description": "Find and connect with me across various social media platforms.",
+    "youtube": "YouTube Channel",
+    "instagram": "Instagram",
+    "linkedin": "LinkedIn",
+    "followInstagram": "Follow on Instagram",
+    "connectLinkedin": "Connect on LinkedIn",
+    "googleSites": "Google Sites",
+    "openGoogleSites": "Open in New Window",
+    "github": "GitHub Profile",
+    "viewGithub": "View on GitHub",
+    "githubRepo": "Featured Repository",
+    "googleSitesFallback": "For security reasons, Google Sites cannot be displayed directly here."
+  },
+  "certification": {
+    "title": "Certification & Appreciation",
+    "subtitle": "Achievements & Recognition",
+    "description": "A list of professional certifications and awards I have achieved.",
+    "certBtn": "Certification",
+    "apprBtn": "Appreciation",
+    "certifications": [
+      {
+        "title": "Certified Web Developer",
+        "issuer": "BNSP",
+        "date": "2024",
+        "description": "National certification for web development competency issued by the Indonesian National Professional Certification Authority.",
+        "image": "/images/cert-placeholder.jpg"
+      },
+      {
+        "title": "Junior Network Administrator",
+        "issuer": "BNSP",
+        "date": "2024",
+        "description": "National certification for junior network administration competency covering network configuration, troubleshooting, and security.",
+        "image": "/images/cert-placeholder.jpg"
+      },
+      {
+        "title": "IoT Development Fundamentals",
+        "issuer": "Dicoding Indonesia",
+        "date": "2023",
+        "description": "Certification in Internet of Things development covering sensor integration, communication protocols, and cloud connectivity.",
+        "image": "/images/dicoding.webp"
+      },
+      {
+        "title": "Python Programming",
+        "issuer": "Dicoding Indonesia",
+        "date": "2023",
+        "description": "Certification in Python programming fundamentals including data structures, algorithms, and application development.",
+        "image": "/images/dicoding.webp"
+      },
+      {
+        "title": "Cloud Computing Basics",
+        "issuer": "Dicoding Indonesia",
+        "date": "2023",
+        "description": "Fundamental certification covering cloud architecture, deployment models, and cloud service providers.",
+        "image": "/images/dicoding.webp"
+      }
+    ],
+    "appreciations": [
+      {
+        "title": "Best Innovation Award",
+        "from": "Polman Bandung",
+        "date": "2024",
+        "description": "Awarded for outstanding innovation in the final year capstone project on Industrial IoT monitoring system.",
+        "image": "/images/polman.png"
+      },
+      {
+        "title": "1st Place - Web Development Competition",
+        "from": "TechFest 2024",
+        "date": "2024",
+        "description": "Won first place in a national web development competition for building a real-time industrial dashboard.",
+        "image": "/images/cert-placeholder.jpg"
+      },
+      {
+        "title": "Dean's List Achievement",
+        "from": "Polman Bandung",
+        "date": "2023",
+        "description": "Recognized for exceptional academic performance with a GPA above 3.5 for consecutive semesters.",
+        "image": "/images/polman.png"
+      },
+      {
+        "title": "Best Presenter - IoT Seminar",
+        "from": "IEEE Student Branch",
+        "date": "2023",
+        "description": "Awarded best presenter at the IEEE Student Branch IoT seminar for presenting research on smart manufacturing.",
+        "image": "/images/cert-placeholder.jpg"
+      },
+      {
+        "title": "Top Contributor - Open Source",
+        "from": "GitHub Community",
+        "date": "2023",
+        "description": "Recognized as a top open-source contributor for actively maintaining and contributing to community projects.",
+        "image": "/images/cert-placeholder.jpg"
+      }
+    ]
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "tagline": "Built with passion & precision"
+  }
+}
