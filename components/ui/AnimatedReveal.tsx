@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useInView, useScroll, useMotionValueEvent } from "framer-motion";
+import { motion, useInView, useReducedMotion, useScroll, useMotionValueEvent } from "framer-motion";
 import { type ReactNode, useRef, useState } from "react";
 
 interface AnimatedRevealProps {
@@ -17,14 +17,19 @@ export default function AnimatedReveal({
   direction = "auto",
 }: AnimatedRevealProps) {
   const ref = useRef<HTMLDivElement>(null);
-  const isInView = useInView(ref, { once: true, margin: "-60px" });
+  // Keep the reveal reversible so sections animate again when the user scrolls back up.
+  const isInView = useInView(ref, { once: false, margin: "-60px" });
+  const shouldReduceMotion = useReducedMotion();
   const { scrollY } = useScroll();
   const [scrollDir, setScrollDir] = useState<"down" | "up">("down");
 
   useMotionValueEvent(scrollY, "change", (latest) => {
     const prev = scrollY.getPrevious();
     if (prev !== undefined && latest !== prev) {
-      setScrollDir(latest > prev ? "down" : "up");
+      const nextDirection = latest > prev ? "down" : "up";
+      setScrollDir((currentDirection) =>
+        currentDirection === nextDirection ? currentDirection : nextDirection,
+      );
     }
   });
 
@@ -42,14 +47,14 @@ export default function AnimatedReveal({
       ref={ref}
       className={className}
       animate={
-        isInView
+        shouldReduceMotion || isInView
           ? { opacity: 1, x: 0, y: 0 }
           : { opacity: 0, ...offset }
       }
       transition={{
-        duration: 0.8,
+        duration: shouldReduceMotion ? 0 : 0.8,
         ease: [0.22, 1, 0.36, 1],
-        delay: isInView ? delay : 0,
+        delay: shouldReduceMotion || isInView ? delay : 0,
       }}
     >
       {children}

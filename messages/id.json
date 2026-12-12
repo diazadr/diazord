@@ -11,6 +11,17 @@
     "socialMedia": "Sosial Media",
     "contact": "Kontak"
   },
+  "search": {
+    "open": "Buka pencarian",
+    "close": "Tutup pencarian",
+    "placeholder": "Cari pengalaman, proyek, teknologi...",
+    "previewAction": "Buka hasil",
+    "emptyTitle": "Tidak ada hasil",
+    "emptyDescription": "Coba kata kunci lain seperti IoT, Laravel, pendidikan, atau sertifikasi.",
+    "category": {
+      "section": "Bagian"
+    }
+  },
   "hero": {
     "greeting": "Greetings, I'm",
     "name": "Diaz Adriansyah",
@@ -270,53 +281,14 @@
   },
   "projects": {
     "title": "Proyek",
-    "subtitle": "Beberapa karya terbaru saya",
-    "description": "Portofolio proyek-proyek terbaru yang telah saya kerjakan.",
-    "viewProject": "Lihat Proyek",
-    "viewCode": "Kode Sumber",
-    "items": [
-      {
-        "title": "Sistem Pemanen Air Hujan Pintar",
-        "description": "Pemantauan suhu, kelembaban, dan tingkat air secara real-time dengan kontrol pompa pintar otomatis. Dashboard web untuk kontrol manual dan visualisasi data.",
-        "tech": [
-          "ESP8266",
-          "Shiftr.io",
-          "Laravel",
-          "Tailwind CSS"
-        ]
-      },
-      {
-        "title": "Sistem Pakar – Diagnosis Kesalahan Motor AC",
-        "description": "Sistem pakar berbasis aturan untuk mendiagnosis kesalahan pada motor AC tiga fase yang digunakan di lingkungan industri. Diagnosis interaktif berbasis gejala.",
-        "tech": [
-          "FastAPI",
-          "Next.js",
-          "Docker"
-        ]
-      },
-      {
-        "title": "QC Tools – Perangkat Statistik",
-        "description": "Toolkit QC berbasis React untuk analisis statistik. Termasuk Checksheet, Pareto, dan Histogram berdasarkan Metode Statistik untuk Peningkatan Kualitas.",
-        "tech": [
-          "React.js",
-          "Tailwind CSS",
-          "JavaScript"
-        ]
-      },
-      {
-        "title": "Kontroler Robot Sepak Bola WiFi",
-        "description": "Aplikasi mobile untuk mengendalikan mobil robot sepak bola via WiFi menggunakan konektivitas ESP8266 dan perintah pengenalan suara.",
-        "tech": [
-          "MIT App Inventor",
-          "ESP8266",
-          "Speech Recognizer"
-        ]
-      }
-    ],
-    "details": {
-      "featuredRepo": "Repositori Pilihan",
-      "loadingRepo": "Memuat detail repositori..."
-    }
+    "subtitle": "Koleksi karya di GitHub",
+    "description": "Jelajahi proyek, eksperimen, dan solusi yang saya bangun melalui repositori GitHub.",
+    "ctaEyebrow": "OPEN SOURCE / GITHUB",
+    "ctaTitle": "Lihat semua proyek yang saya kerjakan",
+    "ctaDescription": "Daripada menampilkan proyek satu per satu di sini, saya menyimpan seluruh source code, eksperimen, dan dokumentasi proyek di GitHub. Kunjungi profil saya untuk melihat repository terbaru, teknologi yang digunakan, dan proses di balik setiap karya.",
+    "ctaButton": "Kunjungi GitHub",
+    "ctaHint": "Repository terbaru & eksperimen teknis",
+    "back": "Kembali"
   },
   "contact": {
     "title": "Hubungi Saya",
@@ -338,16 +310,11 @@
     "subtitle": "Terhubung dengan saya",
     "description": "Temukan dan terhubung dengan saya melalui berbagai platform media sosial.",
     "youtube": "Kanal YouTube",
-    "instagram": "Instagram",
     "linkedin": "LinkedIn",
-    "followInstagram": "Ikuti di Instagram",
     "connectLinkedin": "Terhubung di LinkedIn",
-    "googleSites": "Google Sites",
-    "openGoogleSites": "Buka di Tab Baru",
     "github": "Profil GitHub",
     "viewGithub": "Buka di GitHub",
-    "githubRepo": "Repositori Pilihan",
-    "googleSitesFallback": "Untuk alasan keamanan, Google Sites tidak dapat ditampilkan secara langsung di sini."
+    "githubRepo": "Repositori Pilihan"
   },
   "certification": {
     "title": "Sertifikasi & Penghargaan",

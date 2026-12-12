@@ -163,7 +163,7 @@ export default function EducationPage({
                             <motion.div
                                 initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}
-                                viewport={{ once: true }}
+                                viewport={{ once: false }}
                                 transition={{ duration: 0.5 }}
                             >
                                 <h2 className="text-2xl md:text-3xl font-bold font-heading text-blue-950 dark:text-white mb-5">
@@ -184,7 +184,7 @@ export default function EducationPage({
                                 <motion.div
                                     initial={{ opacity: 0, y: 20 }}
                                     whileInView={{ opacity: 1, y: 0 }}
-                                    viewport={{ once: true }}
+                                    viewport={{ once: false }}
                                     transition={{ duration: 0.5, delay: 0.1 }}
                                 >
                                     <h2 className="text-2xl md:text-3xl font-bold font-heading text-blue-950 dark:text-white mb-5">
@@ -215,7 +215,7 @@ export default function EducationPage({
                                 <motion.div
                                     initial={{ opacity: 0, y: 20 }}
                                     whileInView={{ opacity: 1, y: 0 }}
-                                    viewport={{ once: true }}
+                                    viewport={{ once: false }}
                                     transition={{ duration: 0.5, delay: 0.2 }}
                                 >
                                     <h2 className="text-2xl md:text-3xl font-bold font-heading text-blue-950 dark:text-white mb-5">
@@ -233,7 +233,7 @@ export default function EducationPage({
                             <motion.div
                                 initial={{ opacity: 0, x: 20 }}
                                 whileInView={{ opacity: 1, x: 0 }}
-                                viewport={{ once: true }}
+                                    viewport={{ once: false }}
                                 transition={{ duration: 0.5, delay: 0.15 }}
                                 className="lg:sticky lg:top-32 self-start"
                             >

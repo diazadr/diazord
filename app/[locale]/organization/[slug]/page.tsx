@@ -470,7 +470,7 @@ function OrganizationalDetail({
                                     className="flex items-start gap-4 p-5"
                                     initial={{ opacity: 0, x: -10 }}
                                     whileInView={{ opacity: 1, x: 0 }}
-                                    viewport={{ once: true }}
+                                    viewport={{ once: false }}
                                     transition={{
                                         delay: i * 0.06,
                                         duration: 0.35,
@@ -529,7 +529,7 @@ function OrganizationalDetail({
                                             key={i}
                                             initial={{ opacity: 0, y: 16 }}
                                             whileInView={{ opacity: 1, y: 0 }}
-                                            viewport={{ once: true }}
+                                            viewport={{ once: false }}
                                             transition={{
                                                 delay: i * 0.08,
                                                 duration: 0.45,

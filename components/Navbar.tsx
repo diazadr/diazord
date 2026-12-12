@@ -6,8 +6,8 @@ import { useScroll, useMotionValueEvent } from "framer-motion";
 import { useTranslations } from "next-intl";
 import LangToggle from "./ui/LangToggle";
 import ThemeToggle from "./ui/ThemeToggle";
-import { CHAMFER_ICON } from "./ui/ChamferCard";
 import { cn } from "@/lib/utils";
+import SearchCommand from "./SearchCommand";
 
 export default function Navbar({ theme = "light" }: { theme?: "light" | "dark" } = {}) {
   const t = useTranslations("nav");
@@ -112,12 +112,26 @@ export default function Navbar({ theme = "light" }: { theme?: "light" | "dark" }
 
         {/* Controls - Right */}
         <div className="hidden lg:flex items-center gap-3 shrink-0">
+          <SearchCommand
+            triggerClassName={cn(
+              !scrolled && theme === "dark"
+                ? "text-white hover:bg-white/10"
+                : "text-[#194581] hover:bg-blue-950/10 dark:text-blue-400 dark:hover:bg-blue-400/10"
+            )}
+          />
           <ThemeToggle />
           <LangToggle />
         </div>
 
         {/* Mobile Controls */}
         <div className="flex items-center gap-3 lg:hidden ml-auto">
+          <SearchCommand
+            triggerClassName={cn(
+              !scrolled && theme === "dark"
+                ? "text-white hover:bg-white/10"
+                : "text-[#194581] hover:bg-blue-950/10 dark:text-blue-400 dark:hover:bg-blue-400/10"
+            )}
+          />
           <ThemeToggle />
           <LangToggle />
           <button

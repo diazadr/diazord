@@ -1,6 +1,6 @@
 "use client";
 
-import { Linkedin, Instagram, Youtube, Mail } from "lucide-react";
+import { Linkedin, Youtube, Mail } from "lucide-react";
 import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import AnimatedReveal from "./ui/AnimatedReveal";
@@ -8,7 +8,6 @@ import { CHAMFER_ICON_TR, CHAMFER_LG_TR } from "./ui/ChamferCard";
 
 const footerSocials = [
   { icon: Linkedin, href: "https://linkedin.com/in/", label: "LinkedIn" },
-  { icon: Instagram, href: "https://instagram.com/diaz.ord", label: "Instagram" },
   { icon: Youtube, href: "https://youtube.com/@DiazordArchive", label: "YouTube" },
   { icon: Mail, href: "mailto:diazadr.dev@gmail.com", label: "Email" },
 ];

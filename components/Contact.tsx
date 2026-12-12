@@ -5,7 +5,7 @@ import { useState, useTransition } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { Mail, MapPin, Clock, Linkedin, Instagram, Youtube } from "lucide-react";
+import { Mail, MapPin, Clock, Linkedin, Youtube } from "lucide-react";
 import { useTranslations } from "next-intl";
 import SectionHeading from "./ui/SectionHeading";
 import AnimatedReveal from "./ui/AnimatedReveal";
@@ -20,7 +20,6 @@ const contactLinks = [
 
 const contactSocials = [
   { icon: Linkedin, href: "https://www.linkedin.com/in/diazadr/", label: "LinkedIn", hoverColor: "hover:bg-[#0A66C2]" },
-  { icon: Instagram, href: "https://www.instagram.com/diazord_/", label: "Instagram", hoverColor: "hover:bg-[#E1306C]" },
   { icon: Youtube, href: "https://youtube.com/@DiazordArchive", label: "YouTube", hoverColor: "hover:bg-[#FF0000]" },
 ];
 

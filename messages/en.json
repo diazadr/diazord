@@ -11,6 +11,17 @@
     "socialMedia": "Social",
     "contact": "Contact"
   },
+  "search": {
+    "open": "Open search",
+    "close": "Close search",
+    "placeholder": "Search experience, projects, technologies...",
+    "previewAction": "Open result",
+    "emptyTitle": "No results found",
+    "emptyDescription": "Try another keyword like IoT, Laravel, education, or certification.",
+    "category": {
+      "section": "Section"
+    }
+  },
   "hero": {
     "greeting": "Greetings, I'm",
     "name": "Diaz Adriansyah",
@@ -270,53 +281,14 @@
   },
   "projects": {
     "title": "Projects",
-    "subtitle": "Some of my recent work",
-    "description": "A portfolio of the latest projects I have worked on.",
-    "viewProject": "View Project",
-    "viewCode": "Source Code",
-    "items": [
-      {
-        "title": "Smart Rainwater Harvesting System",
-        "description": "Real-time monitoring of temperature, humidity, and water level with automated smart pump control. Web dashboard for manual control and data visualization.",
-        "tech": [
-          "ESP8266",
-          "Shiftr.io",
-          "Laravel",
-          "Tailwind CSS"
-        ]
-      },
-      {
-        "title": "Expert System – AC Motor Fault Diagnosis",
-        "description": "Rule-based expert system for diagnosing faults in three-phase AC motors used in industrial environments. Interactive symptom-based diagnosis.",
-        "tech": [
-          "FastAPI",
-          "Next.js",
-          "Docker"
-        ]
-      },
-      {
-        "title": "QC Tools – Statistical Toolkit",
-        "description": "React-based QC toolkit for statistical analysis. Includes Checksheet, Pareto, and Histogram based on Statistical Methods for Quality Improvement.",
-        "tech": [
-          "React.js",
-          "Tailwind CSS",
-          "JavaScript"
-        ]
-      },
-      {
-        "title": "WiFi Robot Soccer Controller",
-        "description": "Mobile application for controlling a soccer robot car via WiFi using ESP8266 connectivity and voice recognition commands.",
-        "tech": [
-          "MIT App Inventor",
-          "ESP8266",
-          "Speech Recognizer"
-        ]
-      }
-    ],
-    "details": {
-      "featuredRepo": "Featured Repository",
-      "loadingRepo": "Loading repository details..."
-    }
+    "subtitle": "A collection of work on GitHub",
+    "description": "Explore the projects, experiments, and solutions I build through my GitHub repositories.",
+    "ctaEyebrow": "OPEN SOURCE / GITHUB",
+    "ctaTitle": "See everything I have been building",
+    "ctaDescription": "Instead of listing each project one by one here, I keep the source code, experiments, and project documentation on GitHub. Visit my profile to explore the latest repositories, technologies, and the thinking behind each piece of work.",
+    "ctaButton": "Visit GitHub",
+    "ctaHint": "Latest repositories & technical experiments",
+    "back": "Back"
   },
   "contact": {
     "title": "Get In Touch",
@@ -338,16 +310,11 @@
     "subtitle": "Connect with me online",
     "description": "Find and connect with me across various social media platforms.",
     "youtube": "YouTube Channel",
-    "instagram": "Instagram",
     "linkedin": "LinkedIn",
-    "followInstagram": "Follow on Instagram",
     "connectLinkedin": "Connect on LinkedIn",
-    "googleSites": "Google Sites",
-    "openGoogleSites": "Open in New Window",
     "github": "GitHub Profile",
     "viewGithub": "View on GitHub",
-    "githubRepo": "Featured Repository",
-    "googleSitesFallback": "For security reasons, Google Sites cannot be displayed directly here."
+    "githubRepo": "Featured Repository"
   },
   "certification": {
     "title": "Certification & Appreciation",

@@ -110,7 +110,7 @@ export default function Organizational() {
                                                                             x: 0,
                                                                         }}
                                                                         viewport={{
-                                                                            once: true,
+                                                                            once: false,
                                                                         }}
                                                                         transition={{
                                                                             delay:

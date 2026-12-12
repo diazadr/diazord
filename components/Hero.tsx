@@ -2,14 +2,13 @@
 
 import { useEffect, useState } from "react";
 import { motion, useMotionValue, useTransform } from "framer-motion";
-import { Linkedin, Instagram, Youtube, Mail, Download, ArrowDown } from "lucide-react";
+import { Linkedin, Youtube, Mail, Download, ArrowDown } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { TypeAnimation } from "react-type-animation";
 import { CHAMFER, CHAMFER_LG, CHAMFER_ICON } from "./ui/ChamferCard";
 
 const socials = [
   { icon: Linkedin, href: "https://linkedin.com/in/", label: "LinkedIn", hoverColor: "hover:bg-[#0A66C2]" },
-  { icon: Instagram, href: "https://instagram.com/diaz.ord", label: "Instagram", hoverColor: "hover:bg-[#E1306C]" },
   { icon: Youtube, href: "https://youtube.com/@DiazordArchive", label: "YouTube", hoverColor: "hover:bg-[#FF0000]" },
   { icon: Mail, href: "mailto:diazadr.dev@gmail.com", label: "Email", hoverColor: "hover:bg-[#EA4335]" },
 ];

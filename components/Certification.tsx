@@ -141,7 +141,7 @@ export default function Certification() {
                                 className="h-full bg-[#194581] rounded-full"
                                 initial={{ width: 0 }}
                                 whileInView={{ width: "100%" }}
-                                viewport={{ once: true }}
+                                viewport={{ once: false }}
                                 transition={{ duration: 1, delay: i * 0.15 }}
                               />
                             </div>
@@ -222,7 +222,7 @@ export default function Certification() {
                                 className="h-full bg-[#194581] rounded-full"
                                 initial={{ width: 0 }}
                                 whileInView={{ width: "100%" }}
-                                viewport={{ once: true }}
+                                viewport={{ once: false }}
                                 transition={{ duration: 1, delay: i * 0.15 }}
                               />
                             </div>
